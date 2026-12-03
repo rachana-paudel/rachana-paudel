@@ -4,6 +4,10 @@
 
 <img align="center" src="https://raw.githubusercontent.com/plexpt/plexpt/snake/github-snake.svg">
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rachana-paudel/rachana-paudel/output/github-contribution-grid-snake.svg"
+       alt="GitHub Contribution Snake" />
+</p>
 
 
 <h1 align="center">Hi 👋, I'm Rachana Paudel</h1>
